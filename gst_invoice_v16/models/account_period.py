@@ -1,7 +1,7 @@
 from datetime import datetime, timedelta
 from dateutil.relativedelta import relativedelta
 from odoo import api, fields, models, _
-from odoo.osv import expression
+from odoo.fields import Domain
 from odoo.exceptions import UserError, RedirectWarning
 
 
@@ -72,11 +72,11 @@ class AccountPeriod(models.Model):
     @api.model
     def name_search(self, name='', domain=None, operator='ilike', limit=100):
         args = list(domain or [])
-        if operator in expression.NEGATIVE_TERM_OPERATORS:
+        if operator in Domain.NEGATIVE_OPERATORS:
             domain = [('code', operator, name), ('name', operator, name)]
         else:
             domain = ['|', ('code', operator, name), ('name', operator, name)]
-        objs = self.search(expression.AND([domain, args]), limit=limit)
+        objs = self.search(Domain.AND([domain, args]), limit=limit)
         return [(obj.id, obj.display_name) for obj in objs]
 
     def write(self, vals):
@@ -158,11 +158,11 @@ class AccountPeriod(models.Model):
     @api.model
     def name_search(self, name='', domain=None, operator='ilike', limit=100):
         args = list(domain or [])
-        if operator in expression.NEGATIVE_TERM_OPERATORS:
+        if operator in Domain.NEGATIVE_OPERATORS:
             domain = [('code', operator, name), ('name', operator, name)]
         else:
             domain = ['|', ('code', operator, name), ('name', operator, name)]
-        objs = self.search(expression.AND([domain, args]), limit=limit)
+        objs = self.search(Domain.AND([domain, args]), limit=limit)
         return [(obj.id, obj.display_name) for obj in objs]
 
     def write(self, vals):
