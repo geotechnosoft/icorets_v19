@@ -6,7 +6,7 @@ class UploadDocument(models.TransientModel):
     _description = 'Upload Document'
 
     binary_file = fields.Binary('Upload Document', attachment=False)
-    file_name = fields.Char('Upload Document')
+    file_name = fields.Char('File Name')
 
     def update_pod_document(self):
         active_id = self.env.context.get('active_id')

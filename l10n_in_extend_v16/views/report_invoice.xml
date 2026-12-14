@@ -23,7 +23,7 @@
           </t>
         </xpath>
         
-        <xpath expr="//t[@name='account_invoice_line_accountable']/td[@class='text-end o_price_total']" position="before">
+        <xpath expr="//t[@name='account_invoice_line_accountable']/td[hasclass('text-end', 'o_price_total')]" position="before">
           <t t-if="o.company_id.country_id.code == 'IN'">
             <td t-if="'SGST' in taxcols" class="text-right">
               <span class="text-nowrap" t-esc="taxes.get(line.id, {}).get('SGST', 0.0)" 

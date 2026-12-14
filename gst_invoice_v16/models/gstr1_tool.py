@@ -142,7 +142,7 @@ class Gstr1Tool(models.Model):
                                  required=True, readonly=True,
                                  default=lambda self: self.env.company)
     journal_id = fields.Many2one('account.journal')  # Added By Cj
-    journal_ids = fields.Many2many('account.journal')
+    journal_ids = fields.Many2many('account.journal', string='Journals')
     is_invoices_fetch = fields.Boolean(string='Is Invoices Fetched', default=False)  # Added By Jayesh
     merged_data_filename = fields.Char("GSTR_Merged.xlsx")
     merged_data = fields.Binary()
