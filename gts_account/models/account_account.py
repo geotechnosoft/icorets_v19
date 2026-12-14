@@ -2,6 +2,7 @@ from odoo import models, fields
 
 
 class AccountAccount(models.Model):
+    # _inherit = 'account.account'
     _inherit = 'account.account'
 
     is_tds = fields.Boolean(string="Is TDS Account?")
