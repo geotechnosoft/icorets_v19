@@ -38,6 +38,7 @@ class SaleOrderInherit(models.Model):
     desc = fields.Char('Description')
     is_short_close = fields.Boolean(store=True)
     closer_date = fields.Datetime()
+    l10n_in_journal_id = fields.Many2one("account.journal", string="L10n Journal")
 
     @api.depends('amount_total')
     def _amt_in_words(self):
