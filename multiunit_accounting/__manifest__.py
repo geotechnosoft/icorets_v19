@@ -9,6 +9,7 @@
     """,
     'sequence': 10,
     'category': 'Accounting/Accounting',
+    'author': 'Planet Odoo',
     'website': 'https://planet-odoo.com/',
     'depends': ['base', 'account', 'account_accountant', 'l10n_in', 'gts_account'],
     'license': 'LGPL-3',

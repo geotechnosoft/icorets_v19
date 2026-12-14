@@ -7,6 +7,7 @@
 {
     'name': 'po_accounting_v16 (v19 compatibility)',
     'version': '19.0.1.0.0',
+    'author': 'Planet Odoo',
     'category': 'Hidden',
     'depends': ['gts_account'],
     'data': [],

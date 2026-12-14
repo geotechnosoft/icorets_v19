@@ -4,6 +4,7 @@
 {
     "name": "Indian - Accounting extend",
     "version": "19.0.1.0.0",
+    "author": "Planet Odoo",
     "description": """
 Indian Accounting extend.
 ====================================

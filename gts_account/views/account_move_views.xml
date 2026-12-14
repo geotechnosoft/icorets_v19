@@ -23,7 +23,7 @@
                 <field name="move_amt" force_save="1"/>
                 <field name="residual_amount" force_save="1"/>
                 <field name="amount" readonly="reconciled_id" sum="Total Amount"/>
-                <button name="unlink" type="object" invisible="reconciled_id or not id" icon="fa-trash"/>
+                <button name="unlink" type="object" invisible="reconciled_id or not id" title="Delete line" icon="fa-trash"/>
                 <button name="button_undo_reconciliation" type="object" invisible="not reconciled_id" title="Revert reconciliation" icon="fa-undo"/>
             </list>
         </field>

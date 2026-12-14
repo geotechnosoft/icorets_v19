@@ -5,6 +5,7 @@
     'sequence': -100,
     'description': """ InterBranch Sale and Purchase """,
     'category': 'Productivity',
+    'author': 'Planet Odoo',
     'website': 'https://planet-odoo.com',
     'depends': ['base', 'sale_stock', 'purchase_stock', 'gts_account', 'icorets'],
     'license': 'LGPL-3',
