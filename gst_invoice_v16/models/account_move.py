@@ -10,7 +10,7 @@ class AccountMove(models.Model):
                                 ('uploaded', 'Uploaded to govt'),
                                 ('filed', 'Filed')
                             ],
-                            string='GST Status',
+                            string='GSTR Filing Status',
                             default="not_uploaded",
                             copy=False,
                             help="status will be consider during gst import, "

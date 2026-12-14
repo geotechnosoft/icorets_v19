@@ -21,7 +21,7 @@ class GSTRReconciliation(models.Model):
         'account.period', string='To Period')
 
     journal_id = fields.Many2one('account.journal', required=False)
-    journal_ids = fields.Many2many('account.journal', required=True)
+    journal_ids = fields.Many2many('account.journal', string='Journals', required=True)
 
     ####   FOR B2B ######################
     b2b_reconciled_moves = fields.One2many('reconciled.move.line', 'b2b_gstr_reco_id', 'b2b_reconciled_rel', copy=False)
