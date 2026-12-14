@@ -20,5 +20,6 @@ Goods and Services Tax Reconciliation in Odoo""",
   "application"          :  True,
   "installable"          :  True,
   "auto_install"         :  False,
+  "license"              :  "LGPL-3",
 
 }
