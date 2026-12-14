@@ -4,5 +4,5 @@ from odoo.exceptions import UserError
 
 class AccountMove(models.Model):
     _inherit = "account.move"
-    _name = "account.move"
+    # _name = "account.move"
 
