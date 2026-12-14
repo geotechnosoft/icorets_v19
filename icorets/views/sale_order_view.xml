@@ -46,6 +46,7 @@
                        options="{'no_open': True, 'no_edit': True, 'no_create': True}"
                        readonly="state == 'sale'"/>
                 <field name="journal_id" options="{'no_create': True}" readonly="state == 'sale'"/>
+                <field name="l10n_in_journal_id" options="{'no_create': True}" readonly="state == 'sale'"/>
             </xpath>
 
             <xpath expr="//group[@name='sale_header']" position="after">
