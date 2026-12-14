@@ -36,8 +36,8 @@
 							<list>
 								<field name="name"/>
 								<field name="identification_id"/>
-								<button name="delete_employee_zk" type="object" icon="fa-times-circle" groups="hr_biometric_machine_zk.group_zk_manager" context="{'machine_id':parent.id}" confirm="Surely you want to delete the employee of the zkteco device?" help="Delete employee of zkteco device."/>
-								<button name="disassociate_employee_zk" type="object" icon="fa-chain-broken" groups="hr_biometric_machine_zk.group_zk_manager" context="{'machine_id':parent.id}" confirm="Are you sure you want to unlink the zkteco user from your system?" help="Unlink a zkteco user from the device created on his odoo system."/>
+								<button name="delete_employee_zk" type="object" icon="fa-times-circle" title="Delete employee from ZKTeco device" groups="hr_biometric_machine_zk.group_zk_manager" context="{'machine_id':parent.id}" confirm="Surely you want to delete the employee of the zkteco device?" help="Delete employee of zkteco device."/>
+								<button name="disassociate_employee_zk" type="object" icon="fa-chain-broken" title="Unlink ZKTeco user" groups="hr_biometric_machine_zk.group_zk_manager" context="{'machine_id':parent.id}" confirm="Are you sure you want to unlink the zkteco user from your system?" help="Unlink a zkteco user from the device created on his odoo system."/>
 							</list>
 						</field>
 					</page> 
