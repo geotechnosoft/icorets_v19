@@ -12,7 +12,9 @@ GTS Point of Sale Enhancements:
     'author': 'GeoTechnosoft',
     'license': 'LGPL-3',
     'depends': ['point_of_sale', 'stock'],
-    'data': [],
+    'data': [
+        'views/res_config_settings_views.xml',
+    ],
     'assets': {
         'point_of_sale._assets_pos': [
             'gts_pos/static/src/**/*',

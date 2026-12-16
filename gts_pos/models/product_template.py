@@ -1,6 +1,5 @@
 # -*- coding: utf-8 -*-
 from odoo import api, models
-from odoo.fields import Domain
 
 
 class ProductTemplate(models.Model):
@@ -90,14 +89,6 @@ class ProductTemplate(models.Model):
             qty_by_tmpl = self._get_pos_source_location_stock(config)
             domain = [*domain, ('id', 'in', list(qty_by_tmpl.keys()))]
         return domain
-
-    @api.model
-    def load_product_from_pos(self, config_id, domain, offset=0, limit=0):
-        config = self.env['pos.config'].browse(config_id)
-        if config.picking_type_id.default_location_src_id:
-            qty_by_tmpl = self._get_pos_source_location_stock(config)
-            domain = Domain(domain) & Domain('id', 'in', list(qty_by_tmpl.keys()))
-        return super().load_product_from_pos(config_id, domain, offset=offset, limit=limit)
 
     @api.model
     def get_pos_source_location_stock(self, config_id, product_tmpl_ids=None):
